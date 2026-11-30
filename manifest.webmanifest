@@ -1,0 +1,30 @@
+{
+ "name": "무주 넘버원스키",
+ "short_name": "넘버원스키",
+ "id": "./",
+ "start_url": "./?source=app",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0E0F10",
+ "theme_color": "#0E0F10",
+ "lang": "ko",
+ "description": "무주 넘버원스키 — 리조트 길안내, 일행 위치 공유, 앱 전용 쿠폰",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
